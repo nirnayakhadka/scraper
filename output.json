@@ -1,0 +1,39 @@
+{
+  "entertainment_news": [
+    {
+      "title": "मण्डलामा नाटक ‘चरणदास चोर’ [तस्बिरहरु]",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/entertainment/dramacharandashchormandalathetre20260312dsc4349-1332026022319-1000x0.jpg&w=701&h=0",
+      "author": "दीपक केसी",
+      "category": "मनोरञ्जन"
+    },
+    {
+      "title": "‘राम नाम सत्य’को टिजर सार्वजनिक",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/raam-naam-satya-1332026021230-1000x0.jpg&w=701&h=0",
+      "author": "कान्तिपुर संवाददाता",
+      "category": "मनोरञ्जन"
+    },
+    {
+      "title": "भक्तपुर फिल्म महोत्सव हुँदै ",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/news-1232026084956-1000x0.png&w=701&h=0",
+      "author": "कान्तिपुर संवाददाता",
+      "category": "मनोरञ्जन"
+    },
+    {
+      "title": "चुनावपछि हलमा नयाँ फिल्म 'लालिमा'",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/lalima-1232026090124-1000x0.png&w=701&h=0",
+      "author": "कान्तिपुर संवाददाता",
+      "category": "मनोरञ्जन"
+    },
+    {
+      "title": "आमिर खान प्रोडक्सनको नयाँ फिल्म ‘एक दिन’ आउँदै, कस्तो छ ट्रेलर ?",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/ek-din-1232026084625-1000x0.jpg&w=701&h=0",
+      "author": "कान्तिपुर संवाददाता",
+      "category": "मनोरञ्जन"
+    }
+  ],
+  "cartoon_of_the_day": {
+    "title": "कान्तिपुर दैनिकमा आज प्रकाशित अविनको कार्टुन",
+    "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2022/third-party/gajab-chha-ba-821129-copy-1332026062304-1000x0.jpg&w=601&h=0",
+    "author": "अविन"
+  }
+}
